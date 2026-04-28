@@ -1,0 +1,141 @@
+// Zed settings
+//
+// For information on how to configure Zed, see the Zed
+// documentation: https://zed.dev/docs/configuring-zed
+//
+// To see all of Zed's default settings without changing your
+// custom settings, run `zed: open default settings` from the
+// command palette (cmd-shift-p / ctrl-shift-p)
+{
+	"project_panel": {
+  "dock": "left"
+ },
+ "outline_panel": {
+  "dock": "left"
+ },
+ "collaboration_panel": {
+  "dock": "left"
+ },
+ "agent": {
+  "enabled": false,
+  "button": false,
+  "dock": "right",
+  "favorite_models": [],
+  "model_parameters": []
+ },
+ "git_panel": {
+  "dock": "left"
+ },
+ "vim_mode": true,
+	"base_keymap": "JetBrains",
+	"ui_font_size": 16,
+	"buffer_font_size": 15,
+	"theme": {
+		"mode": "system",
+		"light": "One Light",
+		"dark": "One Dark"
+	},
+	"formatter": "auto",
+	"format_on_save": "on",
+	"tab_size": 2,
+	"hard_tabs": true,
+	"preferred_line_length": 100,
+	"soft_wrap": "preferred_line_length",
+	"remove_trailing_whitespace_on_save": true,
+	"ensure_final_newline_on_save": true,
+	"languages": {
+		"Java": {
+			"tab_size": 4,
+			"hard_tabs": false,
+			"preferred_line_length": 100,
+			"format_on_save": "on",
+			"formatter": "language_server"
+		},
+		"TypeScript": {
+			"tab_size": 4,
+			"hard_tabs": false,
+			"preferred_line_length": 100,
+			"format_on_save": "on",
+			"formatter": "prettier",
+			"language_servers": ["tsgo", "!typescript-language-server", "!vtsls"]
+		},
+		"TSX": {
+			"tab_size": 4,
+			"hard_tabs": false,
+			"preferred_line_length": 100,
+			"format_on_save": "on",
+			"formatter": "prettier",
+			"language_servers": ["tsgo", "!typescript-language-server", "!vtsls"]
+		},
+		"JavaScript": {
+			"tab_size": 4,
+			"hard_tabs": false,
+			"preferred_line_length": 100,
+			"format_on_save": "on",
+			"formatter": "prettier"
+		},
+		"JSON": {
+			"tab_size": 4,
+			"hard_tabs": false,
+			"formatter": "prettier"
+		},
+		"Rust": {
+			"tab_size": 4,
+			"hard_tabs": false,
+			"format_on_save": "on"
+		},
+		"Go": {
+			"tab_size": 8,
+			"hard_tabs": true,
+			"format_on_save": "on"
+		},
+		"Python": {
+			"tab_size": 4,
+			"hard_tabs": false,
+			"format_on_save": "on"
+		},
+		"Bazel": {
+			"tab_size": 4,
+			"hard_tabs": false
+		}
+	},
+	"lsp": {
+		"jdtls": {
+			"initialization_options": {
+				"settings": {
+					"java": {
+						"home": "/Library/Java/JavaVirtualMachines/zulu-21.jdk/Contents/Home",
+						"configuration": {
+							"runtimes": [
+								{
+									"name": "JavaSE-17",
+									"path": "/Library/Java/JavaVirtualMachines/zulu-17.jdk/Contents/Home"
+								},
+								{
+									"name": "JavaSE-21",
+									"path": "/Library/Java/JavaVirtualMachines/zulu-21.jdk/Contents/Home"
+								}
+							]
+						},
+						"format": {
+							"settings": {
+								"url": "https://raw.githubusercontent.com/google/styleguide/gh-pages/eclipse-java-google-style.xml",
+								"profile": "GoogleStyle"
+							}
+						},
+						"saveActions": {
+							"organizeImports": true
+						}
+					}
+				}
+			},
+			"binary": {
+				"ignore_system_version": true,
+				"path_lookup": true,
+				"env": {
+					"JAVA_HOME": "/Library/Java/JavaVirtualMachines/zulu-21.jdk/Contents/Home"
+				}
+			}
+		}
+	}
+}
